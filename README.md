@@ -59,4 +59,4 @@ An Android rowing speed coach. It measures the river current with a short drift 
 
 ## Outside code
 
-I row for **University of Limerick Boat Club**. I represented Ireland at the 2025 Junior Home International and won the B Final of Championship Pairs at the Metropolitan Regatta in London as an U17 pair. Much of what I build comes from problems I've had on the water.
+I row for **University of Limerick Boat Club**. I represented Ireland at the 2025 Junior Home International and enjoy problem solving and football!
